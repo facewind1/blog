@@ -1,6 +1,6 @@
 ---
 title: Neovim配置
-published: 2026-01-06
+published: 2026-01-24
 description: Neovim的安装及插件配置
 image: https://wangyk.oss-cn-chengdu.aliyuncs.com/blog/neovim.svg
 tags: [文本编辑, Neovim]
